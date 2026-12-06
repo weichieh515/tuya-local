@@ -10,9 +10,9 @@ entities:
         type: string
         optional: true
         mapping:
-          - dps_val: open
-            value: open
           - dps_val: close
+            value: open
+          - dps_val: open
             value: close
           - dps_val: stop
             value: stop
@@ -22,16 +22,12 @@ entities:
         range:
           min: 0
           max: 100
-        mapping:
-          - invert: true
       - id: 3
         type: integer
         name: current_position
         range:
           min: 0
           max: 100
-        mapping:
-          - invert: true
   - entity: cover
     name: Night
     icon: mdi:weather-night

@@ -166,6 +166,9 @@ class TuyaLocalCover(TuyaLocalEntity, CoverEntity):
                 elif cmd == "close":
                     return "closing"
 
+        # Position is >= 5 and not actively opening/closing, so treat as opened
+        return "opened"
+
     @property
     def is_opening(self):
         """Return if the cover is opening or not."""
