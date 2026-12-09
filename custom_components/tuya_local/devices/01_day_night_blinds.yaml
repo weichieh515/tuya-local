@@ -33,6 +33,13 @@ entities:
     icon: mdi:weather-night
     class: blind
     dps:
+      - id: 1
+        name: control
+        type: string
+        optional: true
+        mapping:
+          - dps_val: stop
+            value: stop
       - id: 101
         type: integer
         name: position
@@ -41,7 +48,7 @@ entities:
           max: 100
         mapping:
           - invert: true
-      - id: 101
+      - id: 102
         type: integer
         name: current_position
         range:

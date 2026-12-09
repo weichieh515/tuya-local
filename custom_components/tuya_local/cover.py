@@ -55,7 +55,11 @@ class TuyaLocalCover(TuyaLocalEntity, CoverEntity):
 
         self._support_flags = CoverEntityFeature(0)
         if self._position_dp:
-            self._support_flags |= CoverEntityFeature.SET_POSITION
+            self._support_flags |= (
+                CoverEntityFeature.SET_POSITION
+                | CoverEntityFeature.OPEN
+                | CoverEntityFeature.CLOSE
+            )
         if self._control_dp:
             if "stop" in self._control_dp.values(self._device):
                 self._support_flags |= CoverEntityFeature.STOP
